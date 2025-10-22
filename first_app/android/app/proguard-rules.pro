@@ -1,0 +1,1 @@
+# Add Firebase ProGuard rules if needed
